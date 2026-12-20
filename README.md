@@ -99,5 +99,3 @@ The system generates:
 - Clinical validation  
 - Deployment as web application  
 
-
-
